@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEHKANOV BUILDING</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f1f5f9;
+    color:#111827;
+}
+
+header{
+    background:linear-gradient(90deg,#0f172a,#1e3a8a);
+    color:white;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#facc15;
+}
+
+.hero{
+    height:90vh;
+    background:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200') center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:20px;
+    width:80%;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#facc15;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+.about{
+    padding:80px 10%;
+    background:white;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+    color:#1e3a8a;
+}
+
+.about-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-text p{
+    margin-bottom:20px;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.services{
+    padding:80px 10%;
+    background:#e2e8f0;
+}
+
+.service-boxes{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.4s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.box:hover{
+    transform:translateY(-10px);
+}
+
+.box img{
+    width:80px;
+    margin-bottom:20px;
+}
+
+.box h3{
+    margin-bottom:15px;
+    color:#1e3a8a;
+}
+
+.projects{
+    padding:80px 10%;
+    background:white;
+}
+
+.project-gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project-gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.project-gallery img:hover{
+    transform:scale(1.05);
+}
+
+.stats{
+    padding:80px 10%;
+    background:#1e3a8a;
+    color:white;
+}
+
+.stats-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+    text-align:center;
+}
+
+.stat h2{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.contact{
+    padding:80px 10%;
+    background:#f8fafc;
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.contact-info{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-info h3{
+    margin-bottom:25px;
+    color:#1e3a8a;
+}
+
+.contact-info p{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.contact-form{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #cbd5e1;
+    border-radius:10px;
+}
+
+.contact-form button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#1e3a8a;
+    color:white;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    background:#0f172a;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.footer-social{
+    margin-top:20px;
+}
+
+.footer-social a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+.footer-social a:hover{
+    color:#facc15;
+}
+
+@media(max-width:900px){
+
+    .about-container{
+        grid-template-columns:1fr;
+    }
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+DEHKANOV BUILDING
+</div>
+
+<nav>
+<a href="#">Bosh sahifa</a>
+<a href="#">Biz haqimizda</a>
+<a href="#">Xizmatlar</a>
+<a href="#">Loyihalar</a>
+<a href="#">Bog'lanish</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Zamonaviy Qurilish Xizmati</h1>
+
+<p>
+Sifatli uylar, zamonaviy binolar va professional qurilish xizmatlari
+</p>
+
+<a href="#" class="btn">Bog'lanish</a>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h2 class="section-title">
+Biz haqimizda
+</h2>
+
+<div class="about-container">
+
+<img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1200">
+
+<div class="about-text">
+
+<p>
+DEHKANOV BUILDING kompaniyasi zamonaviy va mustahkam qurilish xizmatlarini taqdim etadi.
+</p>
+
+<p>
+Biz ko‘p qavatli uylar, kottejlar, ofislar va sanoat obyektlarini qurish bilan shug‘ullanamiz.
+</p>
+
+<p>
+Har bir loyiha professional muhandislar va tajribali ustalar tomonidan amalga oshiriladi.
+</p>
+
+<p>
+Mijozlar ishonchi va sifat bizning asosiy maqsadimiz hisoblanadi.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="services">
+
+<h2 class="section-title">
+Bizning xizmatlar
+</h2>
+
+<div class="service-boxes">
+
+<div class="box">
+
+<img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png">
+
+<h3>Uy qurilishi</h3>
+
+<p>
+Zamonaviy va qulay xonadonlar qurilishi.
+</p>
+
+</div>
+
+<div class="box">
+
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+<h3>Interyer dizayn</h3>
+
+<p>
+Ichki dizayn va zamonaviy ta'mirlash ishlari.
+</p>
+
+</div>
+
+<div class="box">
+
+<img src="https://cdn-icons-png.flaticon.com/512/2920/2920277.png">
+
+<h3>Ta'mirlash</h3>
+
+<p>
+Barcha turdagi sifatli ta'mirlash xizmatlari.
+</p>
+
+</div>
+
+<div class="box">
+
+<img src="https://cdn-icons-png.flaticon.com/512/1995/1995470.png">
+
+<h3>Loyiha chizish</h3>
+
+<p>
+Professional loyiha va arxitektura xizmatlari.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="projects">
+
+<h2 class="section-title">
+Bizning loyihalar
+</h2>
+
+<div class="project-gallery">
+
+<img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200">
+
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200">
+
+<img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200">
+
+<img src="https://images.unsplash.com/photo-1448630360428-65456885c650?q=80&w=1200">
+
+<img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200">
+
+<img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?q=80&w=1200">
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stats-container">
+
+<div class="stat">
+<h2>150+</h2>
+<p>Tugallangan loyiha</p>
+</div>
+
+<div class="stat">
+<h2>10+</h2>
+<p>Yillik tajriba</p>
+</div>
+
+<div class="stat">
+<h2>300+</h2>
+<p>Mamnun mijozlar</p>
+</div>
+
+<div class="stat">
+<h2>24/7</h2>
+<p>Qo'llab-quvvatlash</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2 class="section-title">
+Bog'lanish
+</h2>
+
+<div class="contact-container">
+
+<div class="contact-info">
+
+<h3>Aloqa ma'lumotlari</h3>
+
+<p>
+📞 Telefon: +998 94 941 61 16
+</p>
+
+<p>
+📧 Gmail: xusniyordehkanov@gmail.com
+</p>
+
+<p>
+💬 Telegram: @DEHKANOV_uzb
+</p>
+
+<p>
+📍 Manzil: Toshkent, O'zbekiston
+</p>
+
+<p>
+⏰ Ish vaqti: 08:00 - 20:00
+</p>
+
+</div>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Ismingiz">
+
+<input type="email" placeholder="Email">
+
+<textarea rows="6" placeholder="Xabaringiz"></textarea>
+
+<button>Yuborish</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>
+DEHKANOV BUILDING
+</h2>
+
+<p>
+Sifatli va zamonaviy qurilish xizmatlari
+</p>
+
+<div class="footer-social">
+
+<a href="tel:+998949416116">
+Telefon
+</a>
+
+<a href="mailto:xusniyordehkanov@gmail.com">
+Gmail
+</a>
+
+<a href="https://t.me/DEHKANOV_uzb">
+Telegram
+</a>
+
+</div>
+
+<p style="margin-top:20px;">
+© 2026 DEHKANOV BUILDING
+</p>
+
+</footer>
+
+</body>
+</html>
